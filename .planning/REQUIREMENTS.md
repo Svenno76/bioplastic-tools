@@ -1,72 +1,91 @@
-# Vertex AI Image Generation Skill — Requirements
+# Bioplasticsportal Content Tracker — Requirements
 
-## Table Stakes (Must-Have)
+## Functional Requirements
 
-- [ ] **R1** — Google Cloud project with Vertex AI API enabled
-- [ ] **R2** — gcloud CLI installed and authenticated to user's GCP account
-- [ ] **R3** — Python SDK (google-cloud-aiplatform) installed and functional
-- [ ] **R4** — Image generation API calls succeed with Imagen model
-- [ ] **R5** — Generated images display in Claude Code output
-- [ ] **R6** — Generated images saved to local directory with naming scheme
+### FR1: Content Scraping
+- **FR1.1** Scraper must retrieve content from all 6 sections of bioplasticsportal.com
+- **FR1.2** Extract structured data: title, URL, publish date, content/summary, author (if present)
+- **FR1.3** Handle pagination (multiple pages per section)
+- **FR1.4** Preserve HTML structure where relevant (links, formatting)
 
-## Features (Phased Delivery)
+### FR2: Supabase Integration
+- **FR2.1** Store content in PostgreSQL tables with proper normalization
+- **FR2.2** Schema includes metadata tables: news, blog_posts, companies, events, market_studies, glossary_terms
+- **FR2.3** Support deduplication (URL-based primary keys)
+- **FR2.4** Track sync timestamp and change status (new/updated/unchanged)
+- **FR2.5** Full-text search enabled on content columns
 
-### Phase 1: Google Cloud Setup
-- [ ] **F1.1** — Guide user through Google Cloud project creation
-- [ ] **F1.2** — Enable Vertex AI API in the project
-- [ ] **F1.3** — Document project ID for later use
-- [ ] **F1.4** — Guide gcloud CLI installation
-- [ ] **F1.5** — Execute `gcloud auth login` and verify authentication
+### FR3: Scheduling
+- **FR3.1** Automated daily sync (scheduled job)
+- **FR3.2** Manual trigger via `/bioplasticsportal-sync` skill
+- **FR3.3** Scheduled job runs without user intervention
+- **FR3.4** Logs sync results (success/failure, items processed)
 
-### Phase 2: SDK Setup & Testing
-- [ ] **F2.1** — Install google-cloud-aiplatform Python package
-- [ ] **F2.2** — Create test script to verify Vertex AI connectivity
-- [ ] **F2.3** — Test image generation with sample prompt
-- [ ] **F2.4** — Confirm API responses and error handling
+### FR4: Change Detection
+- **FR4.1** Compare new content against existing records
+- **FR4.2** Flag new entries, updates, and deletions
+- **FR4.3** Track change history (optional: audit trail)
 
-### Phase 3: Skill Implementation
-- [ ] **F3.1** — Create `/image-gen` skill with prompt parameter
-- [ ] **F3.2** — Implement image generation via Vertex AI API
-- [ ] **F3.3** — Save generated images to `~/.claude/images/` or similar
-- [ ] **F3.4** — Display image inline in Claude Code output
-- [ ] **F3.5** — Add error handling for API failures, quota errors, timeout
+### FR5: Error Handling
+- **FR5.1** Graceful handling of network errors, timeouts, parsing failures
+- **FR5.2** Retry logic with exponential backoff
+- **FR5.3** Alert on critical failures (database down, scraper broken)
 
-### Phase 4: Polish & Documentation
-- [ ] **F4.1** — Create skill help/documentation
-- [ ] **F4.2** — Handle edge cases (empty prompts, very long prompts, etc.)
-- [ ] **F4.3** — Add image metadata tracking (prompt, timestamp, size)
-- [ ] **F4.4** — Test with various prompts and edge cases
+## Non-Functional Requirements
 
-## Success Criteria
+### NFR1: Performance
+- **NFR1.1** Scrape + sync < 5 minutes for full run
+- **NFR1.2** Database queries responsive (< 1 second)
 
-- User can invoke `/image-gen "a serene landscape at sunset"` from Claude Code
-- Image is generated via Vertex AI within 10-30 seconds
-- Image displays inline in Claude output
-- Image is saved to disk with clear naming
-- All error cases handled gracefully with user-friendly messages
+### NFR2: Reliability
+- **NFR2.1** 99% uptime for scheduled jobs
+- **NFR2.2** No data loss on sync failures (idempotent operations)
+
+### NFR3: Maintainability
+- **NFR3.1** Well-documented code and schema
+- **NFR3.2** Configuration externalized (API keys, URLs)
+- **NFR3.3** Easily updatable content selectors (CSS/XPath)
+
+### NFR4: Security
+- **NFR4.1** Supabase credentials stored securely (.env.local, not committed)
+- **NFR4.2** No sensitive data logged
+- **NFR4.3** Rate limiting on API calls to respect site
 
 ## Constraints
 
-- **Google Cloud**: User's account, project-scoped quota limits
-- **Cost**: Pay-per-call Imagen pricing applies (user responsible)
-- **Authentication**: Assumes gcloud CLI properly authenticated
-- **Python**: Requires Python 3.8+ environment
+- **C1** Must use Supabase (managed PostgreSQL)
+- **C2** Must respect bioplasticsportal.com robots.txt and rate limits
+- **C3** Daily schedule only (no sub-daily frequency)
+- **C4** Content must be publicly available (no login/paywall content)
 
-## Assumptions
+## Data Model — Core Tables
 
-- User has valid Google Cloud account with billing enabled
-- User can create new GCP projects
-- User's machine has Python 3.8+ installed
-- Internet connectivity to Google Cloud APIs available
+**news**
+- id (UUID, PK), title, url (unique), published_at, summary, full_content, created_at, updated_at, change_status
 
-## Out of Scope (Explicitly Excluded)
+**blog_posts**
+- id (UUID, PK), title, url (unique), published_at, author, summary, full_content, created_at, updated_at, change_status
 
-- Custom model training
-- Image editing/manipulation after generation
-- Integration with other image services (DALL-E, Midjourney, etc.)
-- Batch generation mode
-- Web UI or dashboard for images
+**companies**
+- id (UUID, PK), name, url (unique), description, industry, created_at, updated_at, change_status
 
-## Last Updated
+**events**
+- id (UUID, PK), title, url (unique), event_date, location, description, created_at, updated_at, change_status
 
-2026-03-31 — Requirements defined from quick-path outline
+**market_studies**
+- id (UUID, PK), title, url (unique), published_at, publisher, summary, created_at, updated_at, change_status
+
+**glossary_terms**
+- id (UUID, PK), term (unique), definition, related_terms (array), created_at, updated_at, change_status
+
+## Success Metrics
+
+- 100+ news articles indexed
+- 20+ blog posts indexed
+- 188 company profiles indexed
+- 21+ events indexed
+- 10+ market studies indexed
+- 50+ glossary terms indexed
+- Daily sync success rate > 95%
+- Average sync duration < 5 minutes
+- Zero data loss across syncs

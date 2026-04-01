@@ -1,0 +1,14 @@
+{
+  "passed": 5,
+  "failed": 0,
+  "total": 5,
+  "details": {
+    "env_variables": true,
+    "adc_authentication": true,
+    "sdk_initialization": true,
+    "image_generation": true,
+    "image_path": "generated_images/test_imagen_20260401_211202.png",
+    "error_handling": true
+  },
+  "timestamp": "2026-04-01T21:12:02.883279"
+}
