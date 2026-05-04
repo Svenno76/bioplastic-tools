@@ -1,50 +1,43 @@
 # Project State
 
 ## Current Status
-**Date:** 2026-04-01  
-**Stage:** Planning Complete — Ready for Phase 1  
-**Next Action:** Begin Supabase setup
+**Date:** 2026-05-04  
+**Stage:** Phase 2 — Ready to plan (News Page Discovery)  
+**Next Action:** Run gsd-discuss-phase 2, then plan and execute news page discovery
 
 ## Completed
 
-✓ Website analysis (bioplasticsportal.com is industry news hub + company directory)  
-✓ Requirements gathered (all sections, scheduled job, search indexing)  
-✓ Project vision defined  
-✓ Data model designed  
-✓ 6-phase roadmap created  
-✓ Tech stack identified (needs final confirmation)  
+✓ Phase 1: Supabase project created, 6 tables + sync_log created, connection validated  
+✓ Phase 1: 182 companies loaded from GitHub repo markdown files  
+✓ Project vision pivoted (2026-05-04): News intelligence system — company news pages → AI newswriter → GitHub publish  
+✓ ROADMAP updated to reflect new 5-phase plan  
 
 ## In Progress
 
-- None (waiting for user approval)
+- Phase 2: News Page Discovery (context gathering via gsd-discuss-phase)
 
 ## Pending
 
-- [ ] User review and approval of plan
-- [ ] Confirm tech stack choices (Node/Python? Cheerio/Puppeteer?)
-- [ ] Phase 1 execution: Supabase setup
+- [ ] Phase 2: Discover news/press/blog page URLs for 182 companies
+- [ ] Phase 3: Daily article scraper
+- [ ] Phase 4: AI newswriter + GitHub publisher
+- [ ] Phase 5: Scheduling & monitoring
 
-## Decisions Needed
+## Decisions Made
 
-1. **Backend Language:** Node.js or Python?
-   - Node.js: Faster to write, good Supabase client
-   - Python: Better for data processing, BeautifulSoup mature
+| Decision | Choice | Rationale |
+|----------|--------|-----------|
+| Backend language | Node.js | Good Supabase client, faster iteration |
+| Database | Supabase PostgreSQL | Managed service, project: bioplasticsportal |
+| Publishing target | bioplastic-website GitHub repo | Stories go live as Hugo markdown files |
+| AI writer | Claude API | Best quality, already have GCP/Anthropic access |
+| Scraping library | Playwright | Already installed, handles JS-heavy sites |
 
-2. **Scraping Approach:** Static parsing or headless browser?
-   - Cheerio/BeautifulSoup: Fast, lightweight (for static content)
-   - Puppeteer: Handles JavaScript-rendered content
+## Decisions Still Needed
 
-3. **Scheduling:** GitHub Actions, Cloud Tasks, or cron?
-   - GitHub Actions: Free, easy to set up
-   - Cloud Tasks: If using GCP (you have GCP project)
-   - Cron: If running on VPS/always-on machine
-
-## Notes
-
-- User has existing GCP project (claude-code-491112) — could leverage for scheduling
-- Supabase has generous free tier (500K rows, 1GB storage)
-- Website appears to be static HTML (no heavy JS), so Cheerio/BeautifulSoup should suffice
-- Daily sync conservative enough to avoid rate limiting
+1. **Scheduling:** GitHub Actions or local cron? (Phase 5)
+2. **News page discovery approach:** Heuristic URL guessing vs. full page crawl?
+3. **Article dedup:** By URL only, or also by title/date?
 
 ## Risk Status
 

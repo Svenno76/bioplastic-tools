@@ -1,134 +1,114 @@
-# Bioplasticsportal Content Tracker — Roadmap
+# Bioplasticsportal News Intelligence System — Roadmap
+
+## Vision
+
+Monitor 182+ bioplastics companies daily. Find new articles on their news/press pages, use Claude AI to write polished news stories, and publish them instantly to the bioplastic-website GitHub repo — so bioplasticsportal.com is always first to cover breaking bioplastics industry news.
 
 ## Phase Structure
 
-### Phase 1: Supabase Setup & Schema Design
-**Duration:** ~1 day  
+### Phase 1: Supabase Setup & Schema Design ✅
+**Duration:** 1 day  
 **Goal:** Provision Supabase project, design schema, create tables
 
 **Deliverables:**
 - Supabase project created and authenticated
-- Database schema designed and implemented
-- All 6 content tables created (news, blog_posts, companies, events, market_studies, glossary_terms)
-- Full-text search indices configured
+- 6 content tables created (companies, news, blog_posts, events, market_studies, glossary_terms)
+- 182 companies loaded from GitHub repo markdown files
 - Connection validated
 
-**Success:** Schema ready to receive data, tables queryable
+**Success:** ✅ Done — 182 companies in Supabase, schema queryable
 
 ---
 
-### Phase 2: Content Scraper Implementation
-**Duration:** ~2 days  
-**Goal:** Build scraper that extracts all content sections
-
-**Deliverables:**
-- Scraper code (Node.js/Python/Go TBD)
-- Handles all 6 content sections
-- Pagination support
-- Structured data extraction (title, URL, date, content, etc.)
-- Error handling and retries
-- Rate limiting/respectful crawling
-
-**Success:** Scraper successfully extracts 100+ items from site
-
----
-
-### Phase 3: Supabase Sync & Deduplication
+### Phase 2: News Page Discovery
 **Duration:** ~1 day  
-**Goal:** Connect scraper to Supabase, implement deduplication
+**Goal:** For each of the 182 companies, find and store the URL of their news/press/blog page
 
 **Deliverables:**
-- Sync logic (insert/update existing records)
-- Deduplication by URL
-- Change detection (new/updated/unchanged flagging)
-- Transaction handling for data integrity
-- Sync logging
+- `news_page_url` column added to companies table in Supabase
+- Playwright-based scraper that visits each company website and finds their news/press/blog page
+- Discovery results stored in Supabase (URL + confidence score + page type)
+- Coverage report: how many companies have a discoverable news page
 
-**Success:** First full sync completes, data appears in Supabase
+**Success:** 60%+ of companies have a news page URL stored in Supabase
 
 ---
 
-### Phase 4: Scheduled Automation
-**Duration:** ~1 day  
-**Goal:** Set up daily automated sync
+### Phase 3: Daily Article Scraper
+**Duration:** ~1–2 days  
+**Goal:** Scrape each discovered news page daily, extract new articles, store in Supabase
 
 **Deliverables:**
-- Scheduled job configuration (cron/cloud scheduler/GitHub Actions)
-- Environment setup (.env.local, credentials)
-- Logging and monitoring
-- Error alerting
+- Scraper that visits each company's news page
+- Extracts: article title, URL, publish date, content/summary
+- Deduplication by URL (no re-processing known articles)
+- `scraped_articles` table in Supabase
+- Change detection: only new articles trigger the AI writer
 
-**Success:** Daily sync runs automatically at specified time
+**Success:** New articles from company news pages appear in Supabase within 24h of publication
 
 ---
 
-### Phase 5: Claude Code Skill Integration
-**Duration:** ~1 day  
-**Goal:** Create `/bioplasticsportal-sync` skill for manual control
+### Phase 4: AI Newswriter + GitHub Publisher
+**Duration:** ~1–2 days  
+**Goal:** For each new article found, Claude writes a polished news story and publishes it to GitHub
 
 **Deliverables:**
-- Skill that triggers manual sync
-- Skill that checks sync status
-- Skill output shows: items synced, changes detected, next scheduled run
-- Integration with Claude Code
+- Claude API integration: sends scraped article → receives polished news story
+- Story formatted as Hugo-compatible markdown (frontmatter: title, date, tags, company, category, source)
+- Auto-published to `bioplastic-website` GitHub repo under `content/news/`
+- Story filename: `YYYY-MM-DD-slug.md`
 
-**Success:** `/bioplasticsportal-sync` invocable and functional
+**Success:** New article scraped → story live on bioplastic-website within minutes (fully automated)
 
 ---
 
-### Phase 6: Testing & Documentation
+### Phase 5: Scheduling & Monitoring
 **Duration:** ~1 day  
-**Goal:** Validate system, document for future maintenance
+**Goal:** Daily cron runs the full pipeline automatically; failures are visible
 
 **Deliverables:**
-- Integration tests (scraper → DB)
-- Schema documentation
-- Setup guide for running locally
-- Troubleshooting guide
-- Data quality checks
+- Scheduled job (cron or GitHub Actions) running daily
+- Pipeline: scrape → detect new → write story → publish
+- Sync log in Supabase: timestamp, articles found, stories published, errors
+- Error alerting (email or log file)
 
-**Success:** All content sections verified, system documented
+**Success:** Pipeline runs daily without manual intervention; failures are logged and visible
 
 ---
 
 ## Timeline
 
-| Phase | Status | Duration | Starts | Ends |
-|-------|--------|----------|--------|------|
-| 1 | Ready | 1 day | 2026-04-01 | 2026-04-02 |
-| 2 | Waiting | 2 days | 2026-04-02 | 2026-04-04 |
-| 3 | Waiting | 1 day | 2026-04-04 | 2026-04-05 |
-| 4 | Waiting | 1 day | 2026-04-05 | 2026-04-06 |
-| 5 | Waiting | 1 day | 2026-04-06 | 2026-04-07 |
-| 6 | Waiting | 1 day | 2026-04-07 | 2026-04-08 |
+| Phase | Status | Duration | Goal |
+|-------|--------|----------|------|
+| 1 | ✅ Complete | 1 day | Supabase + 182 companies |
+| 2 | 🔄 Next | ~1 day | News page discovery |
+| 3 | Waiting | ~1–2 days | Daily article scraper |
+| 4 | Waiting | ~1–2 days | AI newswriter + GitHub publish |
+| 5 | Waiting | ~1 day | Scheduling + monitoring |
 
-**Total:** ~7 days to full functionality
+**Last updated:** 2026-05-04
 
-## Technology Stack (To Confirm)
+## Technology Stack
 
-- **Backend:** Node.js or Python (TBD)
-- **Scraping:** Cheerio/Beautiful Soup or Puppeteer (TBD)
-- **Database:** Supabase PostgreSQL
-- **Scheduling:** GitHub Actions / Cloud Tasks / Cron (TBD)
-- **Skill Framework:** Claude Code skills (JavaScript)
+- **Backend:** Node.js
+- **Web scraping:** Playwright (already installed)
+- **Database:** Supabase PostgreSQL (project: bioplasticsportal)
+- **AI writing:** Claude API (Anthropic SDK)
+- **Publishing:** GitHub API or git push → bioplastic-website repo
+- **Scheduling:** cron (local) or GitHub Actions (TBD in Phase 5)
 
 ## Risks & Mitigation
 
 | Risk | Probability | Mitigation |
 |------|-------------|-----------|
-| Website structure changes break scraper | Medium | Make selectors configurable, version content structure |
-| Rate limiting from site | Low | Respectful crawling, rate limiting in code |
-| Supabase quota exceeded | Low | Monitor usage, set alerts |
-| Scheduled job fails silently | Low | Logging + monitoring, manual fallback via skill |
-
-## Next Steps
-
-1. **Phase 1 Start:** Begin with Supabase setup
-2. After Phase 1: Review schema with actual site content
-3. After Phase 2: Test scraper output, validate extraction
-4. Final review: Full end-to-end test before going live
+| Company websites block scrapers | Medium | Respectful crawling, user-agent, delays |
+| News page structure varies widely | High | Multiple discovery heuristics (/news, /press, /blog etc.) |
+| AI-written story quality inconsistent | Low | Consistent prompt template, review first few |
+| GitHub publish fails | Low | Retry logic, fallback to local file queue |
+| Supabase free tier pauses (inactivity) | Medium | Keep-alive ping or upgrade to Pro |
 
 ---
 
 **Created:** 2026-04-01  
-**Last Updated:** 2026-04-01
+**Pivoted:** 2026-05-04 — New direction: company news intelligence + AI newswriter
