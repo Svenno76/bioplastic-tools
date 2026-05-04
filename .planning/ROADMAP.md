@@ -22,15 +22,24 @@ Monitor 182+ bioplastics companies daily. Find new articles on their news/press 
 
 ### Phase 2: News Page Discovery
 **Duration:** ~1 day  
-**Goal:** For each of the 182 companies, find and store the URL of their news/press/blog page
+**Goal:** For each of the 182 companies, find and store the URL of their news/press/blog page, native RSS feed, and LinkedIn company page
+
+**Plans:** 3 plans
+
+Plans:
+- [ ] 02-01-PLAN.md — Schema migration (4 new columns) + npm dependency install (p-limit@4, firecrawl)
+- [ ] 02-02-PLAN.md — Main discovery script: heuristic path probe + Playwright fallback + native RSS detection
+- [ ] 02-03-PLAN.md — LinkedIn URL discovery via uvx-installed LinkedIn MCP (interactive runbook)
 
 **Deliverables:**
-- `news_page_url` column added to companies table in Supabase
+- `news_page_url`, `rss_feed_url`, `linkedin_url`, `discovery_status` columns added to companies table in Supabase
 - Playwright-based scraper that visits each company website and finds their news/press/blog page
-- Discovery results stored in Supabase (URL + confidence score + page type)
-- Coverage report: how many companies have a discoverable news page
+- Native RSS feed detection on each discovered news page (`<link rel="alternate">`)
+- LinkedIn URL discovery via interactive Claude Code + LinkedIn MCP (low-volume per ToS safety)
+- Discovery results stored in Supabase (URL + discovery_status)
+- Coverage report (`coverage-report.json`)
 
-**Success:** 60%+ of companies have a news page URL stored in Supabase
+**Success:** 60%+ of companies have a `news_page_url` stored; ≥ 25 companies have a `linkedin_url` populated
 
 ---
 
