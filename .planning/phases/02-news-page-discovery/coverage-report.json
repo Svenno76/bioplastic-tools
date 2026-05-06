@@ -1,0 +1,10 @@
+{
+  "timestamp": "2026-05-06T19:22:58.045Z",
+  "total": 182,
+  "found": 134,
+  "not_found": 48,
+  "errored": 0,
+  "percentage": 74,
+  "target_percentage": 60,
+  "target_met": true
+}
