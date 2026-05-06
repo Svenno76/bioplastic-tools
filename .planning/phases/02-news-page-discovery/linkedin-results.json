@@ -1,1 +1,177 @@
-[]
+[
+  {
+    "id": "f776d94f-a3d8-4346-bd7f-ece24ef7d3ad",
+    "name": "Aduro Clean Technologies",
+    "linkedin_url": null,
+    "status": "not_found",
+    "timestamp": "2026-05-06T20:09:51.037Z"
+  },
+  {
+    "id": "87b0a054-8cef-4cd6-9d0e-d29ec817e585",
+    "name": "Agilyx",
+    "linkedin_url": "https://www.linkedin.com/company/agilyx/",
+    "status": "found",
+    "timestamp": "2026-05-06T20:09:51.037Z"
+  },
+  {
+    "id": "3dabb7bf-7917-47ba-89c7-24f6ae816af8",
+    "name": "AIMPLAS",
+    "linkedin_url": "https://www.linkedin.com/company/aimplas/",
+    "status": "found",
+    "timestamp": "2026-05-06T20:09:51.037Z"
+  },
+  {
+    "id": "a422facd-16d4-40d2-ac98-805deacac1c8",
+    "name": "Algenesis",
+    "linkedin_url": null,
+    "status": "not_found",
+    "timestamp": "2026-05-06T20:09:51.037Z"
+  },
+  {
+    "id": "6fdd4e10-c84b-4d35-a1de-2710d07faa07",
+    "name": "ALPLA",
+    "linkedin_url": "https://www.linkedin.com/company/alpla/",
+    "status": "found",
+    "timestamp": "2026-05-06T20:09:51.037Z"
+  },
+  {
+    "id": "7ef45c04-5059-4fbf-94f6-ad46a1cf24df",
+    "name": "Amcor",
+    "linkedin_url": "https://www.linkedin.com/company/amcor/",
+    "status": "found",
+    "timestamp": "2026-05-06T20:09:51.037Z"
+  },
+  {
+    "id": "d5a17e01-a382-486a-aa22-832c2a5ea220",
+    "name": "Angstrom Group",
+    "linkedin_url": null,
+    "status": "not_found",
+    "timestamp": "2026-05-06T20:09:51.037Z"
+  },
+  {
+    "id": "576e4a81-cf8f-474c-892a-e8fb0bea0cd2",
+    "name": "Arkema S.A.",
+    "linkedin_url": "https://www.linkedin.com/company/arkema/",
+    "status": "found",
+    "timestamp": "2026-05-06T20:09:51.037Z"
+  },
+  {
+    "id": "34ea949a-dec4-4af6-8ff7-783163c4652d",
+    "name": "Asahi Kasei Corporation",
+    "linkedin_url": "https://www.linkedin.com/company/asahi-kasei/",
+    "status": "found",
+    "timestamp": "2026-05-06T20:09:51.037Z"
+  },
+  {
+    "id": "998a52d3-cc50-4a82-8147-e4162b2739d6",
+    "name": "Avantium",
+    "linkedin_url": null,
+    "status": "not_found",
+    "timestamp": "2026-05-06T20:09:51.037Z"
+  },
+  {
+    "id": "34c179b8-abaf-444b-a8b2-8f3622c2b82f",
+    "name": "Balrampur Chini Mills Limited",
+    "linkedin_url": null,
+    "status": "not_found",
+    "timestamp": "2026-05-06T20:09:51.037Z"
+  },
+  {
+    "id": "d2264bd1-a215-44cd-ab95-d040ed950ffb",
+    "name": "BASF SE",
+    "linkedin_url": "https://www.linkedin.com/company/basf/",
+    "status": "found",
+    "timestamp": "2026-05-06T20:09:51.037Z"
+  },
+  {
+    "id": "ee0a1248-7ebb-41f5-b7da-70ddba42ca0e",
+    "name": "Benvic",
+    "linkedin_url": "https://www.linkedin.com/company/benvic/",
+    "status": "found",
+    "timestamp": "2026-05-06T20:09:51.037Z"
+  },
+  {
+    "id": "e9316331-a512-4bfc-8116-59cac630ecb4",
+    "name": "Berry Global",
+    "linkedin_url": null,
+    "status": "not_found",
+    "timestamp": "2026-05-06T20:09:51.037Z"
+  },
+  {
+    "id": "646db997-12b6-499c-8609-c577cf09eac4",
+    "name": "BioBTX",
+    "linkedin_url": null,
+    "status": "not_found",
+    "timestamp": "2026-05-06T20:09:51.037Z"
+  },
+  {
+    "id": "41842b99-8b7c-4194-8b9b-8f470c2f2f00",
+    "name": "Bioelements",
+    "linkedin_url": null,
+    "status": "not_found",
+    "timestamp": "2026-05-06T20:09:51.037Z"
+  },
+  {
+    "id": "ad0d5e00-58b3-4d36-9283-d97e7f3dc996",
+    "name": "Biome Bioplastics",
+    "linkedin_url": null,
+    "status": "not_found",
+    "timestamp": "2026-05-06T20:09:51.037Z"
+  },
+  {
+    "id": "e4fe88cb-e0fb-4b8d-ac4f-5508b9e6647f",
+    "name": "Biopolymer Vietnam",
+    "linkedin_url": null,
+    "status": "not_found",
+    "timestamp": "2026-05-06T20:09:51.037Z"
+  },
+  {
+    "id": "0f46f1c5-c86e-4ca5-a4a8-1d1919da8550",
+    "name": "Blue Ocean Closures (BOC)",
+    "linkedin_url": null,
+    "status": "not_found",
+    "timestamp": "2026-05-06T20:09:51.037Z"
+  },
+  {
+    "id": "a2fd7c02-cf23-4d67-a146-f1cc82411759",
+    "name": "Bluepha",
+    "linkedin_url": "https://www.linkedin.com/company/bluepha/",
+    "status": "found",
+    "timestamp": "2026-05-06T20:09:51.037Z"
+  },
+  {
+    "id": "14c0493c-b63c-4c01-8e62-42c4fa608cea",
+    "name": "Borealis",
+    "linkedin_url": "https://www.linkedin.com/company/borealis/",
+    "status": "found",
+    "timestamp": "2026-05-06T20:09:51.037Z"
+  },
+  {
+    "id": "fe39ef8a-e8d8-4477-9450-8d378dc1565a",
+    "name": "Braskem",
+    "linkedin_url": "https://www.linkedin.com/company/braskem/",
+    "status": "found",
+    "timestamp": "2026-05-06T20:09:51.037Z"
+  },
+  {
+    "id": "f4525ec6-8539-4d70-927d-314106d26536",
+    "name": "Brno University of Technology",
+    "linkedin_url": null,
+    "status": "not_found",
+    "timestamp": "2026-05-06T20:09:51.037Z"
+  },
+  {
+    "id": "187507ae-f071-46f8-955a-c124387d04e5",
+    "name": "CARBIOS",
+    "linkedin_url": "https://www.linkedin.com/company/carbios/",
+    "status": "found",
+    "timestamp": "2026-05-06T20:09:51.037Z"
+  },
+  {
+    "id": "abde6f6a-b88f-45d5-b761-c2f8449d2c78",
+    "name": "Carbon Cell",
+    "linkedin_url": "https://www.linkedin.com/company/carbon-cell/",
+    "status": "found",
+    "timestamp": "2026-05-06T20:09:51.037Z"
+  }
+]
