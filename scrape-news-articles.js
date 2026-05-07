@@ -330,8 +330,23 @@ async function main() {
   console.log(`Report: ${outDir}/scrape-results.json`);
 }
 
-// Export pure helpers for tests
-module.exports = { normalizeUrl, parseDate, isStale };
+// Export pure helpers for tests + integration surface for smoke-test-scraper.js (Plan 03)
+module.exports = {
+  // Pure helpers (Plan 02 contract — used by scrape-news-articles.test.js)
+  normalizeUrl,
+  parseDate,
+  isStale,
+  // Tier extractors (Plan 03 sample-mode integration)
+  scrapeRssFeed,
+  scrapeNewsPageDom,
+  scrapeGoogleNewsRss,
+  processCompany,
+  isFirstRunForCompany,
+  // Constants exposed for assertions in smoke test
+  FRESHNESS_CUTOFF_DAYS,
+  CONCURRENCY,
+  DELAY_BETWEEN_COMPANIES_MS
+};
 
 // Run when invoked directly
 if (require.main === module) {
