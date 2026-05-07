@@ -1,0 +1,127 @@
+{
+  "timestamp": "2026-05-07T19:40:47.323Z",
+  "run_start": "2026-05-07T19:40:34.217Z",
+  "sample_size": 10,
+  "sample_breakdown": {
+    "rss": 5,
+    "dom": 4,
+    "not_found": 1
+  },
+  "companies_with_articles": 10,
+  "success_threshold": 5,
+  "success": true,
+  "tier_totals": {
+    "rss": 48,
+    "dom": 24,
+    "google_news": 172
+  },
+  "phase4_contract": {
+    "rows_with_change_status_new": 24,
+    "rows_with_change_status_unchanged": 211,
+    "total_inserted_in_run": 244,
+    "freshness_cutoff_days": 14,
+    "freshness_violations": 0
+  },
+  "per_company": [
+    {
+      "name": "Biome Bioplastics",
+      "rss_count": 10,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 10,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Blue Ocean Closures (BOC)",
+      "rss_count": 10,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 10,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Angstrom Group",
+      "rss_count": 10,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 10,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Bioelements",
+      "rss_count": 6,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 6,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Brno University of Technology",
+      "rss_count": 12,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 12,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Aduro Clean Technologies",
+      "rss_count": 0,
+      "dom_count": 17,
+      "google_news_count": 0,
+      "inserted": 17,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "AIMPLAS",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 63,
+      "inserted": 63,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Agilyx",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 100,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Algenesis",
+      "rss_count": 0,
+      "dom_count": 7,
+      "google_news_count": 0,
+      "inserted": 7,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "AgroRenew",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 9,
+      "inserted": 9,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    }
+  ]
+}
