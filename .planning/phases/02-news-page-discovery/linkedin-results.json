@@ -173,5 +173,124 @@
     "linkedin_url": "https://www.linkedin.com/company/carbon-cell/",
     "status": "found",
     "timestamp": "2026-05-06T20:09:51.037Z"
+  },
+  {
+    "id": "9fe8aba8-a838-436e-8167-be9ae71175f8",
+    "name": "Cargill",
+    "linkedin_url": "https://www.linkedin.com/company/cargill/",
+    "status": "found",
+    "timestamp": "2026-05-07T18:47:49.448Z"
+  },
+  {
+    "id": "cbf9a2c2-3e65-48a1-b59f-a5394c187d3c",
+    "name": "CJ Bio Indonesia",
+    "linkedin_url": null,
+    "status": "not_found",
+    "timestamp": "2026-05-07T18:47:49.448Z"
+  },
+  {
+    "id": "70d77c22-a211-4822-81d1-6e58c5cca05e",
+    "name": "CJ Biomaterials",
+    "linkedin_url": null,
+    "status": "not_found",
+    "timestamp": "2026-05-07T18:47:49.448Z"
+  },
+  {
+    "id": "c256316b-27f6-4c32-8304-63fbcadfbf9f",
+    "name": "Clariant",
+    "linkedin_url": "https://www.linkedin.com/company/clariant/",
+    "status": "found",
+    "timestamp": "2026-05-07T18:47:49.448Z"
+  },
+  {
+    "id": "af8d6753-05ea-4bb8-86ab-5dbc6e259116",
+    "name": "Coperion",
+    "linkedin_url": "https://www.linkedin.com/company/coperion/",
+    "status": "found",
+    "timestamp": "2026-05-07T18:47:49.448Z"
+  },
+  {
+    "id": "1354fb70-c5f8-4cf1-9742-f5b4bebbb859",
+    "name": "Corbion",
+    "linkedin_url": "https://www.linkedin.com/company/corbion/",
+    "status": "found",
+    "timestamp": "2026-05-07T18:47:49.448Z"
+  },
+  {
+    "id": "5fc0ce52-11aa-4907-8005-43c05c7ccd2a",
+    "name": "Covation Biomaterials",
+    "linkedin_url": "https://www.linkedin.com/company/covation-biomaterials/",
+    "status": "found",
+    "timestamp": "2026-05-07T18:47:49.448Z"
+  },
+  {
+    "id": "f6c7820c-0a5c-419e-8735-ffd5901fd7c8",
+    "name": "Covestro",
+    "linkedin_url": "https://www.linkedin.com/company/covestro/",
+    "status": "found",
+    "timestamp": "2026-05-07T18:47:49.448Z"
+  },
+  {
+    "id": "5ff13278-2d22-4ec9-b80e-86dd3a45ebc7",
+    "name": "Dow Inc.",
+    "linkedin_url": "https://www.linkedin.com/company/dow-chemical/",
+    "status": "found",
+    "timestamp": "2026-05-07T18:47:49.448Z"
+  },
+  {
+    "id": "83a9cbe0-4399-4296-afe2-8b3fd9f2d967",
+    "name": "Ducor Petrochemicals",
+    "linkedin_url": null,
+    "status": "not_found",
+    "timestamp": "2026-05-07T18:47:49.448Z"
+  },
+  {
+    "id": "66f9bdd3-9743-4a4a-80ce-9eeacd8e2333",
+    "name": "DuPont",
+    "linkedin_url": "https://www.linkedin.com/company/dupont/",
+    "status": "found",
+    "timestamp": "2026-05-07T18:47:49.448Z"
+  },
+  {
+    "id": "d9711a5c-3201-43ee-b598-6df7d17e6dae",
+    "name": "Eastman Chemical Company",
+    "linkedin_url": "https://www.linkedin.com/company/eastman/",
+    "status": "found",
+    "timestamp": "2026-05-07T18:47:49.448Z"
+  },
+  {
+    "id": "2cd7cdbb-c80c-468d-87f2-bac37f311459",
+    "name": "Ecovia Bio",
+    "linkedin_url": null,
+    "status": "not_found",
+    "timestamp": "2026-05-07T18:47:49.448Z"
+  },
+  {
+    "id": "47b9f778-7d89-42ac-91a9-77cb5952f785",
+    "name": "Ecovyst",
+    "linkedin_url": null,
+    "status": "not_found",
+    "timestamp": "2026-05-07T18:47:49.448Z"
+  },
+  {
+    "id": "7ab877ed-2e82-4f4c-b466-80f49635e627",
+    "name": "Envigreen Biotech India",
+    "linkedin_url": null,
+    "status": "not_found",
+    "timestamp": "2026-05-07T18:47:49.448Z"
+  },
+  {
+    "id": "cfeed9fa-1c8c-41cf-a935-ae0dbf49df32",
+    "name": "EREMA",
+    "linkedin_url": "https://www.linkedin.com/company/erema-group/",
+    "status": "found",
+    "timestamp": "2026-05-07T18:47:49.448Z"
+  },
+  {
+    "id": "a8479170-ad5b-45b7-a67b-3f1dfdcf495c",
+    "name": "ExxonMobil",
+    "linkedin_url": "https://www.linkedin.com/company/exxonmobil/",
+    "status": "found",
+    "timestamp": "2026-05-07T18:47:49.448Z"
   }
 ]
