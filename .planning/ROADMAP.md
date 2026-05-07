@@ -47,14 +47,22 @@ Plans:
 **Duration:** ~1–2 days  
 **Goal:** Scrape each discovered news page daily, extract new articles, store in Supabase
 
-**Deliverables:**
-- Scraper that visits each company's news page
-- Extracts: article title, URL, publish date, content/summary
-- Deduplication by URL (no re-processing known articles)
-- `scraped_articles` table in Supabase
-- Change detection: only new articles trigger the AI writer
+**Plans:** 3 plans
 
-**Success:** New articles from company news pages appear in Supabase within 24h of publication
+Plans:
+- [ ] 03-01-PLAN.md — Schema verification (reuse existing news table) + install rss-parser, cheerio, chrono-node
+- [ ] 03-02-PLAN.md — Core scraper: scrape-news-articles.js with three-tier extraction (RSS → Playwright DOM → Google News RSS), p-limit(4), 14-day first-run freshness cutoff
+- [ ] 03-03-PLAN.md — Sample run on 10 companies + coverage-report-articles.json + Phase 4 contract verification
+
+**Deliverables:**
+- Scraper that visits each company's news page (or RSS feed, or Google News fallback)
+- Extracts: article title, URL, publish date, summary
+- Deduplication by URL (database-level UNIQUE + ON CONFLICT DO NOTHING)
+- Articles stored in existing `news` table (no new table needed — schema confirmed sufficient)
+- Change detection: rows with `change_status = '''new'''` trigger Phase 4 AI writer
+- 14-day freshness cutoff on first run (prevents Phase 4 from processing entire history)
+
+**Success:** New articles from company news pages appear in Supabase within 24h of publication; ≥ 5 of 10 sample companies yield at least 1 article in the smoke test
 
 ---
 
