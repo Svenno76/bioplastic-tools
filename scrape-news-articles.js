@@ -81,6 +81,12 @@ function isStale(publishedAtIso, now, cutoffDays) {
   return diffDays > cutoffDays;
 }
 
+// Normalized title for dedup: lowercase alphanumeric only, capped at 100 chars
+const MIN_TITLE_NORM_LEN = 20; // titles shorter than this after normalization are generic noise
+function normalizeTitle(title) {
+  return (title || '').toLowerCase().replace(/[^a-z0-9]/g, '').substring(0, 100);
+}
+
 // === Tier 1: RSS extraction ===
 async function scrapeRssFeed(rssFeedUrl, sourceName) {
   try {
@@ -201,6 +207,27 @@ async function isFirstRunForCompany(sourceName) {
   return (count || 0) === 0;
 }
 
+// === Fetch existing normalized titles for a company (for title-based dedup) ===
+async function fetchExistingTitles(sourceName) {
+  const existing = new Set();
+  let from = 0;
+  while (true) {
+    const { data, error } = await getSupabase()
+      .from('news')
+      .select('title')
+      .eq('source_name', sourceName)
+      .range(from, from + 999);
+    if (error || !data || data.length === 0) break;
+    for (const row of data) {
+      const n = normalizeTitle(row.title);
+      if (n.length >= MIN_TITLE_NORM_LEN) existing.add(n);
+    }
+    if (data.length < 1000) break;
+    from += 1000;
+  }
+  return existing;
+}
+
 // === Process one company ===
 async function processCompany(browser, company, googleNewsErrorCounter) {
   const startedAt = Date.now();
@@ -251,13 +278,29 @@ async function processCompany(browser, company, googleNewsErrorCounter) {
       if (a.url && !uniq.has(a.url)) uniq.set(a.url, a);
     }
 
-    const ins = await insertArticles([...uniq.values()], company.name, firstRun);
+    // Title-based dedup: filter out articles whose normalized title already exists for this company
+    const existingTitles = await fetchExistingTitles(company.name);
+    const titleSeen = new Set(existingTitles);
+    const titleFiltered = [];
+    let titleDupes = 0;
+    for (const a of uniq.values()) {
+      const n = normalizeTitle(a.title);
+      if (n.length < MIN_TITLE_NORM_LEN || titleSeen.has(n)) {
+        titleDupes++;
+        continue;
+      }
+      titleSeen.add(n);
+      titleFiltered.push(a);
+    }
+    result.title_dupes = titleDupes;
+
+    const ins = await insertArticles(titleFiltered, company.name, firstRun);
     result.inserted = ins.inserted;
     result.skipped = ins.skipped;
     if (ins.error) { result.errored = true; result.error = ins.error; }
 
     const elapsed = Date.now() - startedAt;
-    console.log(`  [OK] ${company.name} (${elapsed}ms) RSS=${result.rss_count} DOM=${result.dom_count} GN=${result.google_news_count} → +${result.inserted} new, ${result.skipped} dup`);
+    console.log(`  [OK] ${company.name} (${elapsed}ms) RSS=${result.rss_count} DOM=${result.dom_count} GN=${result.google_news_count} → +${result.inserted} new, ${result.skipped} url-dup, ${result.title_dupes} title-dup`);
   } catch (err) {
     result.errored = true;
     result.error = err.message;
@@ -311,6 +354,7 @@ async function main() {
     google_news_articles: results.reduce((s, r) => s + r.google_news_count, 0),
     total_inserted: results.reduce((s, r) => s + r.inserted, 0),
     total_skipped: results.reduce((s, r) => s + r.skipped, 0),
+    total_title_dupes: results.reduce((s, r) => s + (r.title_dupes || 0), 0),
     total_errored: results.filter(r => r.errored).length,
     per_company: results
   };
@@ -325,7 +369,8 @@ async function main() {
   console.log(`DOM articles:     ${totals.dom_articles}`);
   console.log(`Google News:      ${totals.google_news_articles}`);
   console.log(`Inserted (new):   ${totals.total_inserted}`);
-  console.log(`Skipped (dup):    ${totals.total_skipped}`);
+  console.log(`Skipped (url-dup):${totals.total_skipped}`);
+  console.log(`Skipped (title-dup):${totals.total_title_dupes}`);
   console.log(`Errored:          ${totals.total_errored}`);
   console.log(`Report: ${outDir}/scrape-results.json`);
 }
@@ -336,6 +381,8 @@ module.exports = {
   normalizeUrl,
   parseDate,
   isStale,
+  normalizeTitle,
+  MIN_TITLE_NORM_LEN,
   // Tier extractors (Plan 03 sample-mode integration)
   scrapeRssFeed,
   scrapeNewsPageDom,
