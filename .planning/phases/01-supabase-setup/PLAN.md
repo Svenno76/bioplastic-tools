@@ -132,6 +132,15 @@ Create SCHEMA.md with:
 
 ---
 
+## Open TODOs (added 2026-04-14)
+
+- [ ] **Review all table columns** — audit each of the 6 tables to confirm current columns match actual data available on bioplasticsportal.com
+  - [ ] Add `tags TEXT[]` column to all relevant tables — capture the frontmatter tags/categories attached to each content item (articles, blog posts, etc.)
+  - [ ] Check if any other fields are present on the site but missing from the schema (e.g. author images, company logos, country, social links)
+  - [ ] `companies` table: linkedin_profile, twitter_profile, rss_feed columns were scripted (add-columns.sql) — confirm whether these were actually applied in Supabase
+
+---
+
 **Duration:** 1–2 hours  
 **Ready to execute:** Yes  
 **Created:** 2026-04-01
