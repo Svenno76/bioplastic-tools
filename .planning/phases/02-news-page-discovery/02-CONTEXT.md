@@ -21,7 +21,7 @@ This phase does NOT scrape article content — it only discovers and catalogs so
 
 ### Tool Stack
 - **D-01:** Playwright — primary discovery tool. Visit each company homepage, find news/press/blog page URL by scanning nav links and trying common paths (/news, /press, /newsroom, /blog, /press-releases, /media).
-- **D-02:** RSSHub (self-hosted via Docker) — generate RSS feeds for company news pages that don't have a native RSS feed. This is the bridge that makes Phase 3 RSS-first scraping possible.
+- **D-02:** ~~RSSHub (self-hosted via Docker) — generate RSS feeds for company news pages that don't have a native RSS feed.~~ **[REVISED 2026-05-05, user decision Q1=A]** Phase 2 stores `news_page_url` only. RSS-Bridge / RSSHub setup and per-company feed generation is deferred to Phase 3. This keeps Phase 2 focused on URL discovery.
 - **D-03:** stickerdaniel/linkedin-mcp-server — browser-based MCP server using the user's own LinkedIn session. Used to find the LinkedIn company page URL for each company. Low volume (few lookups/day) to stay within safe usage limits.
 - **D-04:** Firecrawl MCP (free tier, 500 credits/month) — fallback scraper for JS-heavy company sites where Playwright struggles to find nav links.
 
@@ -40,7 +40,7 @@ This phase does NOT scrape article content — it only discovers and catalogs so
 
 ### Discovery Strategy
 - **D-11:** Combined approach — heuristic path guessing first (fast HTTP check on /news, /press, /newsroom etc.), then homepage Playwright crawl if heuristics fail. Minimizes full browser loads.
-- **D-12:** RSS detection — after finding news page URL, check for `<link rel="alternate" type="application/rss+xml">` in page HTML. If not found, generate a RSSHub URL for that page.
+- **D-12:** RSS detection — after finding news page URL, check for `<link rel="alternate" type="application/rss+xml">` in page HTML. **[REVISED 2026-05-05, user decision Q1=A]** If no native RSS found, store `rss_feed_url = null`. Do NOT generate a RSSHub URL in Phase 2 — that is Phase 3 scope.
 - **D-13:** Coverage target — 60% of companies having a discoverable news page is success. Many small/early-stage companies won't have a dedicated news page.
 
 ### Failure Handling

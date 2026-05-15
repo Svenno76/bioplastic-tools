@@ -688,15 +688,11 @@ This phase is additive (new script + new columns) — no rename/refactor involve
 
 ## Open Questions
 
-1. **Reuse `linkedin_profile` or add `linkedin_url`?**
-   - What we know: `linkedin_profile` already exists in the schema and is empty. CONTEXT.md D-08 calls for a new `linkedin_url` column.
-   - What's unclear: Whether to deduplicate (reuse `linkedin_profile` for Phase 2 LinkedIn data) or add the new column as specified.
-   - Recommendation: The planner should add `linkedin_url` per D-08 for clean separation, and leave `linkedin_profile` for any future person-level LinkedIn data. Add both columns as specified.
+1. **Reuse `linkedin_profile` or add `linkedin_url`?** — **RESOLVED 2026-05-05**
+   - Decision: Add `linkedin_url` per D-08 for clean semantic separation. `linkedin_profile` stays for future person-level data. Planner added all 4 new columns per spec.
 
-2. **RSS-Bridge for Phase 2 or defer to Phase 3?**
-   - What we know: Phase 2 goal is to store `rss_feed_url`. RSS-Bridge can generate these. But it requires setting up Docker + per-company CSS selectors.
-   - What's unclear: Whether Phase 2 should store RSS-Bridge-generated URLs (which may have poor selector quality) or just store `null` for feedless pages and let Phase 3 decide.
-   - Recommendation: Phase 2 should detect and store native RSS feeds only. Mark feedless pages with `rss_feed_url = null`. Phase 3 can start RSS-Bridge and add the generated URLs before scraping.
+2. **RSS-Bridge for Phase 2 or defer to Phase 3?** — **RESOLVED 2026-05-05 (user decision Q1=A)**
+   - Decision: Phase 2 stores native RSS feed URL only, or `null` if none found. RSS-Bridge setup and per-page feed generation is Phase 3 scope. D-02 and D-12 in CONTEXT.md updated accordingly.
 
 3. **LinkedIn discovery timing**
    - What we know: LinkedIn MCP requires `uvx` (not installed), manual browser login, and then interactive MCP calls.
