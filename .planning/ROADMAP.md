@@ -50,9 +50,9 @@ Plans:
 **Plans:** 3 plans
 
 Plans:
-- [ ] 03-01-PLAN.md — Schema verification (reuse existing news table) + install rss-parser, cheerio, chrono-node
-- [ ] 03-02-PLAN.md — Core scraper: scrape-news-articles.js with three-tier extraction (RSS → Playwright DOM → Google News RSS), p-limit(4), 14-day first-run freshness cutoff
-- [ ] 03-03-PLAN.md — Sample run on 10 companies + coverage-report-articles.json + Phase 4 contract verification
+- [x] 03-01-PLAN.md — Schema verification (reuse existing news table) + install rss-parser, cheerio, chrono-node
+- [x] 03-02-PLAN.md — Core scraper: scrape-news-articles.js with three-tier extraction (RSS → Playwright DOM → Google News RSS), p-limit(4), 14-day first-run freshness cutoff
+- [x] 03-03-PLAN.md — Sample run on 10 companies + coverage-report-articles.json + Phase 4 contract verification
 
 **Deliverables:**
 - Scraper that visits each company's news page (or RSS feed, or Google News fallback)
@@ -69,6 +69,13 @@ Plans:
 ### Phase 4: AI Newswriter + GitHub Publisher
 **Duration:** ~1–2 days  
 **Goal:** For each new article found, Claude writes a polished news story and publishes it to GitHub
+
+**Plans:** 3 plans
+
+Plans:
+- [ ] 04-01-PLAN.md — Wave 0 prerequisites: install @anthropic-ai/sdk, add ANTHROPIC_API_KEY + GITHUB_TOKEN to .env.local, configure git PAT auth, ALTER news table CHECK constraint to allow 'published'
+- [ ] 04-02-PLAN.md — Core script: Supabase fetch (10 oldest 'new' articles) + Claude Haiku 4.5 single-call story+summary generation + Hugo frontmatter assembly + slug-based file write (dry-run capable)
+- [ ] 04-03-PLAN.md — Git publish (single commit per batch) + Supabase update to 'published' with AI summary; end-to-end smoke run with human verification
 
 **Deliverables:**
 - Claude API integration: sends scraped article → receives polished news story

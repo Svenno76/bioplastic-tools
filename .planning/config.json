@@ -5,7 +5,9 @@
   "created": "2026-04-01",
   "targetDate": "2026-04-08",
   "phases": 6,
-  "workflow": "gsd",
+  "workflow": {
+    "_auto_chain_active": false
+  },
   "preferences": {
     "autoResearch": false,
     "autoRoadmap": false,
