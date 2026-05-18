@@ -28,8 +28,8 @@ Monitor 182+ bioplastics companies daily. Find new articles on their news/press 
 
 Plans:
 - [x] 02-01-PLAN.md — Schema migration (4 new columns) + npm dependency install (p-limit@4, firecrawl)
-- [ ] 02-02-PLAN.md — Main discovery script: heuristic path probe + Playwright fallback + native RSS detection
-- [ ] 02-03-PLAN.md — LinkedIn URL discovery via uvx-installed LinkedIn MCP (interactive runbook)
+- [x] 02-02-PLAN.md — Main discovery script: heuristic path probe + Playwright fallback + native RSS detection
+- [x] 02-03-PLAN.md — LinkedIn URL discovery via uvx-installed LinkedIn MCP (interactive runbook)
 
 **Deliverables:**
 - `news_page_url`, `rss_feed_url`, `linkedin_url`, `discovery_status` columns added to companies table in Supabase
