@@ -1,0 +1,1832 @@
+{
+  "timestamp": "2026-05-07T19:57:15.682Z",
+  "total_companies": 182,
+  "rss_articles": 349,
+  "dom_articles": 388,
+  "google_news_articles": 5158,
+  "total_inserted": 5397,
+  "total_skipped": 494,
+  "total_errored": 0,
+  "per_company": [
+    {
+      "name": "AgroRenew",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 9,
+      "inserted": 0,
+      "skipped": 9,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "AIMPLAS",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 63,
+      "inserted": 0,
+      "skipped": 63,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Aduro Clean Technologies",
+      "rss_count": 0,
+      "dom_count": 1,
+      "google_news_count": 0,
+      "inserted": 0,
+      "skipped": 1,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Agilyx",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 0,
+      "skipped": 100,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Algenesis",
+      "rss_count": 0,
+      "dom_count": 7,
+      "google_news_count": 0,
+      "inserted": 0,
+      "skipped": 7,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "ALPLA",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 100,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Angstrom Group",
+      "rss_count": 10,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 0,
+      "skipped": 10,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Amcor",
+      "rss_count": 0,
+      "dom_count": 1,
+      "google_news_count": 0,
+      "inserted": 1,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Bakelite",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 100,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Arkema S.A.",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 73,
+      "inserted": 73,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Avantium",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 100,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Asahi Kasei Corporation",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 81,
+      "inserted": 81,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Balrampur Chini Mills Limited",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 100,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "BBCA Group",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 7,
+      "inserted": 7,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "BASF SE",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 100,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Benvic",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 24,
+      "inserted": 24,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Bio-On",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 100,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Berry Global",
+      "rss_count": 0,
+      "dom_count": 1,
+      "google_news_count": 0,
+      "inserted": 0,
+      "skipped": 1,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "BioBTX",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 12,
+      "inserted": 11,
+      "skipped": 1,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Balrampur Chini Mills Limited",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 0,
+      "skipped": 100,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Biome Bioplastics",
+      "rss_count": 10,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 0,
+      "skipped": 10,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Bioelements",
+      "rss_count": 6,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 0,
+      "skipped": 6,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "BIOWEG",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 13,
+      "inserted": 13,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Blue Circle Olefins",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 15,
+      "inserted": 15,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Biotec",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 100,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Biopolymer Vietnam",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 0,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Blue Ocean Closures (BOC)",
+      "rss_count": 10,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 0,
+      "skipped": 10,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Borealis",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 100,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Bluepha",
+      "rss_count": 0,
+      "dom_count": 4,
+      "google_news_count": 0,
+      "inserted": 4,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Braskem Siam Company Limited",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 7,
+      "inserted": 7,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Brno University of Technology",
+      "rss_count": 12,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 0,
+      "skipped": 12,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "C2C",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 100,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Braskem",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 100,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "CARBIOS",
+      "rss_count": 10,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 10,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Cardia Bioplastics",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 10,
+      "inserted": 10,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Carbon Cell",
+      "rss_count": 0,
+      "dom_count": 3,
+      "google_news_count": 0,
+      "inserted": 3,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Cargill",
+      "rss_count": 0,
+      "dom_count": 21,
+      "google_news_count": 0,
+      "inserted": 21,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Celanese Corporation",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 100,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "CJ Bio Indonesia",
+      "rss_count": 10,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 10,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "CJ Biomaterials",
+      "rss_count": 10,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 0,
+      "skipped": 10,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Centre for Science & Technology Innovations (CSTI)",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 0,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Clariant",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 100,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Coperion",
+      "rss_count": 0,
+      "dom_count": 1,
+      "google_news_count": 0,
+      "inserted": 1,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Copersucar International",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 0,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Concordia University",
+      "rss_count": 0,
+      "dom_count": 30,
+      "google_news_count": 0,
+      "inserted": 30,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Corbion",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 100,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Covation Biomaterials",
+      "rss_count": 0,
+      "dom_count": 1,
+      "google_news_count": 0,
+      "inserted": 1,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Covestro",
+      "rss_count": 0,
+      "dom_count": 17,
+      "google_news_count": 0,
+      "inserted": 17,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Danimer Scientific",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 100,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Ducor Petrochemicals",
+      "rss_count": 10,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 10,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Dow Inc.",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 100,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "DuPont",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 100,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Eastman Chemical Company",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 100,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "EcoNest Philippines",
+      "rss_count": 0,
+      "dom_count": 2,
+      "google_news_count": 0,
+      "inserted": 2,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "EcoPlastic Rwanda",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 0,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "CSIR - Council for Scientific and Industrial Research",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 17,
+      "inserted": 17,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Ecovance Vietnam",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 1,
+      "inserted": 1,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Ecopha Biotech",
+      "rss_count": 10,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 10,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Empa (Swiss Federal Laboratories for Materials Science and Technology)",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 62,
+      "inserted": 62,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Emirates Biotech",
+      "rss_count": 10,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 10,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Ecovyst",
+      "rss_count": 0,
+      "dom_count": 2,
+      "google_news_count": 0,
+      "inserted": 2,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Ecovia Bio",
+      "rss_count": 0,
+      "dom_count": 1,
+      "google_news_count": 0,
+      "inserted": 1,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Entec Polymers",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 11,
+      "inserted": 11,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Envigreen Biotech India",
+      "rss_count": 10,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 10,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "EREMA",
+      "rss_count": 0,
+      "dom_count": 1,
+      "google_news_count": 0,
+      "inserted": 1,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "ENVIPLAST Biopolymer",
+      "rss_count": 0,
+      "dom_count": 6,
+      "google_news_count": 0,
+      "inserted": 6,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Erg Bio",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 7,
+      "inserted": 7,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "EuP Egypt",
+      "rss_count": 10,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 10,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "ERT Bioplastics (Earth Renewable Technologies)",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 0,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "European Bioplastics (EUBP)",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 11,
+      "inserted": 11,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Farrel Pomini",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 12,
+      "inserted": 12,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "ExxonMobil",
+      "rss_count": 0,
+      "dom_count": 5,
+      "google_news_count": 0,
+      "inserted": 5,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "FKuR",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 9,
+      "inserted": 7,
+      "skipped": 2,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Exxtend (ExxonMobil Advanced Recycling Technology)",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 0,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Fraunhofer IPMS (Institute for Photonic Microsystems)",
+      "rss_count": 0,
+      "dom_count": 30,
+      "google_news_count": 0,
+      "inserted": 30,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "FORVIA",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 100,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "FKuR Kunststoff",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 10,
+      "inserted": 5,
+      "skipped": 5,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Futamura Chemical Company",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 5,
+      "inserted": 5,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Gabriel-Chemie Group",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 4,
+      "inserted": 4,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Genomatica",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 81,
+      "inserted": 81,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Granulous",
+      "rss_count": 13,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 13,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Futerro",
+      "rss_count": 10,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 10,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Greenitio",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 8,
+      "inserted": 8,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Honda",
+      "rss_count": 0,
+      "dom_count": 3,
+      "google_news_count": 0,
+      "inserted": 3,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Green Dot Bioplastics",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 10,
+      "inserted": 10,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Huhtamaki Oyj",
+      "rss_count": 0,
+      "dom_count": 3,
+      "google_news_count": 0,
+      "inserted": 3,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Huntsman Corporation",
+      "rss_count": 10,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 10,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Hyosung TNC Vietnam",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 0,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Indorama Ventures",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 100,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Husky Technologies",
+      "rss_count": 0,
+      "dom_count": 2,
+      "google_news_count": 0,
+      "inserted": 2,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Ingevity Corporation",
+      "rss_count": 0,
+      "dom_count": 14,
+      "google_news_count": 0,
+      "inserted": 14,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Isiah Enterprises",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 7,
+      "inserted": 7,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Jiangsu Supla Bioplastics",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 5,
+      "inserted": 5,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "ISC3 (International Sustainable Chemistry Collaborative Centre)",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 2,
+      "inserted": 2,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Idemitsu Kosan",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 100,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Kelpi",
+      "rss_count": 20,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 20,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Kemvera",
+      "rss_count": 20,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 20,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "LANXESS",
+      "rss_count": 0,
+      "dom_count": 2,
+      "google_news_count": 0,
+      "inserted": 2,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Lenzing AG",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 100,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Kaneka Corporation",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 54,
+      "inserted": 54,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Loliware",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 50,
+      "inserted": 49,
+      "skipped": 1,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "LG Chem",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 100,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Lubrizol",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 100,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Mitr Phol",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 100,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Mitsubishi Chemical",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 98,
+      "skipped": 2,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "LyondellBasell Industries",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 100,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Mitsui Chemicals",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 91,
+      "skipped": 9,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Monash University",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 100,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Mitsubishi Chemical",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 0,
+      "skipped": 100,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "NAFIGATE Corporation",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 4,
+      "inserted": 4,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Moviplast",
+      "rss_count": 9,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 9,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "NaturePlast",
+      "rss_count": 10,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 10,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "NBC LLC",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 9,
+      "inserted": 9,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "NatureWorks Thailand",
+      "rss_count": 0,
+      "dom_count": 1,
+      "google_news_count": 0,
+      "inserted": 1,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Neste Corporation",
+      "rss_count": 0,
+      "dom_count": 1,
+      "google_news_count": 0,
+      "inserted": 1,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Ningbo Tianan Biologic Materials",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 2,
+      "inserted": 2,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Nexam Chemical",
+      "rss_count": 0,
+      "dom_count": 30,
+      "google_news_count": 0,
+      "inserted": 30,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Norsk e-Fuel",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 64,
+      "inserted": 63,
+      "skipped": 1,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Northern Technologies International Corp",
+      "rss_count": 0,
+      "dom_count": 2,
+      "google_news_count": 0,
+      "inserted": 2,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Notpla",
+      "rss_count": 0,
+      "dom_count": 5,
+      "google_news_count": 0,
+      "inserted": 5,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Novamont",
+      "rss_count": 0,
+      "dom_count": 1,
+      "google_news_count": 0,
+      "inserted": 1,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "NTCP (National Test Centre Circular Plastics)",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 1,
+      "inserted": 0,
+      "skipped": 1,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "OceanSafe",
+      "rss_count": 0,
+      "dom_count": 1,
+      "google_news_count": 0,
+      "inserted": 1,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Octarine Bio",
+      "rss_count": 0,
+      "dom_count": 12,
+      "google_news_count": 0,
+      "inserted": 8,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Orinko Advanced Plastics",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 2,
+      "inserted": 2,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "P2 Science",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 42,
+      "inserted": 42,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Packaging Insights",
+      "rss_count": 50,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 50,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Northeast Forestry University",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 35,
+      "inserted": 35,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Panara",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 59,
+      "inserted": 59,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Petrobras",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 97,
+      "skipped": 3,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Packamama",
+      "rss_count": 10,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 10,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Palsgaard",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 41,
+      "inserted": 40,
+      "skipped": 1,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Plastipol",
+      "rss_count": 10,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 10,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Pew Charitable Trusts",
+      "rss_count": 0,
+      "dom_count": 21,
+      "google_news_count": 0,
+      "inserted": 21,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Power2Polymers",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 1,
+      "inserted": 1,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Praj Industries",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 100,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Pro-Pickle",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 9,
+      "inserted": 9,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "PhaBuilder",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 9,
+      "inserted": 9,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "ProfiKomp Environmental Technologies",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 0,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Promateris",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 9,
+      "inserted": 9,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Psaltry International Limited",
+      "rss_count": 0,
+      "dom_count": 2,
+      "google_news_count": 0,
+      "inserted": 2,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "PTT MCC Biochem",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 10,
+      "inserted": 10,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Radici Group",
+      "rss_count": 0,
+      "dom_count": 1,
+      "google_news_count": 0,
+      "inserted": 1,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Raizen Sugarcane Company",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 0,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Plastipak",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 75,
+      "inserted": 74,
+      "skipped": 1,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Renaissance BioScience and Biome Bioplastics",
+      "rss_count": 10,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 0,
+      "skipped": 10,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Renaissance BioScience",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 26,
+      "inserted": 26,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "RIKEN Center for Emergent Matter Science (CEMS)",
+      "rss_count": 0,
+      "dom_count": 2,
+      "google_news_count": 0,
+      "inserted": 2,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Roquette Frères",
+      "rss_count": 0,
+      "dom_count": 17,
+      "google_news_count": 0,
+      "inserted": 17,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "RWDC Industries",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 28,
+      "inserted": 27,
+      "skipped": 1,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "RWDC Industries",
+      "rss_count": 37,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 37,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Rutgers University",
+      "rss_count": 0,
+      "dom_count": 19,
+      "google_news_count": 0,
+      "inserted": 19,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "SABIC",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 99,
+      "skipped": 1,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Sealed Air Corporation",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 100,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Shenyang University of Chemical Technology",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 13,
+      "inserted": 10,
+      "skipped": 3,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "SaniSure",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 9,
+      "inserted": 9,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "SK Chemicals",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 100,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Shine Bridge Global Inc.",
+      "rss_count": 2,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 2,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Solvay",
+      "rss_count": 0,
+      "dom_count": 19,
+      "google_news_count": 0,
+      "inserted": 19,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Stellenbosch University - Department of Chemistry and Polymer Science",
+      "rss_count": 0,
+      "dom_count": 1,
+      "google_news_count": 0,
+      "inserted": 1,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "String Bio",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 47,
+      "inserted": 46,
+      "skipped": 1,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Stora Enso",
+      "rss_count": 0,
+      "dom_count": 1,
+      "google_news_count": 0,
+      "inserted": 1,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Sway",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 100,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Sukano AG",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 4,
+      "inserted": 4,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Taghleef Industries",
+      "rss_count": 0,
+      "dom_count": 2,
+      "google_news_count": 0,
+      "inserted": 2,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Teknor Apex",
+      "rss_count": 0,
+      "dom_count": 1,
+      "google_news_count": 0,
+      "inserted": 1,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Terra Sol Studio",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 4,
+      "inserted": 4,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Total Corbion PLA / TotalEnergies Corbion",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 0,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "TotalEnergies",
+      "rss_count": 0,
+      "dom_count": 26,
+      "google_news_count": 0,
+      "inserted": 26,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "TIPA",
+      "rss_count": 0,
+      "dom_count": 26,
+      "google_news_count": 0,
+      "inserted": 26,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Towards Chemical and Materials Consulting",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 9,
+      "inserted": 9,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Trinseo",
+      "rss_count": 0,
+      "dom_count": 2,
+      "google_news_count": 0,
+      "inserted": 2,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "TripleW",
+      "rss_count": 0,
+      "dom_count": 19,
+      "google_news_count": 0,
+      "inserted": 19,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Uluu",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 59,
+      "inserted": 59,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "UPM Biochemicals",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 46,
+      "inserted": 46,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Urobo Biotech",
+      "rss_count": 10,
+      "dom_count": 0,
+      "google_news_count": 0,
+      "inserted": 10,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Wacker Chemie AG",
+      "rss_count": 0,
+      "dom_count": 5,
+      "google_news_count": 0,
+      "inserted": 5,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Verde Bioresins",
+      "rss_count": 0,
+      "dom_count": 8,
+      "google_news_count": 0,
+      "inserted": 8,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Wankai New Materials",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 22,
+      "inserted": 22,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Westlake Corporation",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 100,
+      "inserted": 100,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "TotalEnergies Corbion",
+      "rss_count": 0,
+      "dom_count": 0,
+      "google_news_count": 39,
+      "inserted": 27,
+      "skipped": 12,
+      "errored": false,
+      "error": null
+    },
+    {
+      "name": "Zerocircle",
+      "rss_count": 0,
+      "dom_count": 5,
+      "google_news_count": 0,
+      "inserted": 5,
+      "skipped": 0,
+      "errored": false,
+      "error": null
+    }
+  ]
+}

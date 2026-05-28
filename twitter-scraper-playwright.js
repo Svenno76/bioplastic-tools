@@ -81,54 +81,60 @@ function isRecentArticle(dateStr) {
 async function scrapeTwitterPublicFeed(company, browser) {
   let page;
   try {
-    page = await browser.newPage();
+    try {
+      page = await browser.newPage();
+    } catch (err) {
+      console.log(`  ⚠️  Browser context lost, skipping...`);
+      return { success: false, articles: [] };
+    }
+
     page.setDefaultTimeout(30000);
 
     console.log(`  🐦 Loading ${company.name} Twitter profile...`);
 
-    await page.goto(company.twitter_url, { waitUntil: 'networkidle', timeout: 60000 }).catch(() => {
-      console.log(`  ⚠️  Timeout loading profile, continuing with partial load...`);
-    });
+    let pageLoaded = false;
+    try {
+      // Try with shorter timeout and networkidle to catch page load early
+      await page.goto(company.twitter_url, {
+        waitUntil: 'domcontentloaded',
+        timeout: 20000
+      });
+      pageLoaded = true;
+    } catch (err) {
+      if (err.message?.includes('Timeout')) {
+        console.log(`  ℹ️  X blocking automated access (expected) — skipping`);
+      } else {
+        console.log(`  ⚠️  Load failed: ${err.message?.substring(0, 50)}`);
+      }
+      return { success: false, articles: [] };
+    }
+
+    if (!pageLoaded) {
+      return { success: false, articles: [] };
+    }
 
     await page.waitForTimeout(2000);
 
     // Scroll to load tweets
-    for (let i = 0; i < 3; i++) {
-      await page.evaluate(() => window.scrollBy(0, window.innerHeight));
-      await page.waitForTimeout(1500);
+    try {
+      for (let i = 0; i < 3; i++) {
+        await page.evaluate(() => window.scrollBy(0, window.innerHeight));
+        await page.waitForTimeout(1500);
+      }
+    } catch (err) {
+      // Continue even if scrolling fails
     }
 
     // Extract tweets using multiple selector strategies for resilience
-    const tweets = await page.evaluate(() => {
-      const items = [];
+    let tweets = [];
+    try {
+      tweets = await page.evaluate(() => {
+        const items = [];
 
-      // Primary selector: tweet article containers
-      document.querySelectorAll('article[data-testid="tweet"]').forEach(article => {
-        try {
-          const textEl = article.querySelector('[data-testid="tweetText"]');
-          const timeEl = article.querySelector('time');
-
-          if (textEl && timeEl) {
-            const text = textEl.innerText || textEl.textContent || '';
-            const datetime = timeEl.getAttribute('datetime') || '';
-
-            if (text && datetime) {
-              items.push({
-                text: text.substring(0, 500),
-                timestamp: datetime
-              });
-            }
-          }
-        } catch (e) {
-          // Skip malformed tweets
-        }
-      });
-
-      // Fallback selector if primary fails
-      if (items.length === 0) {
-        document.querySelectorAll('[role="article"]').forEach(article => {
+        // Primary selector: tweet article containers
+        document.querySelectorAll('article[data-testid="tweet"]').forEach(article => {
           try {
-            const textEl = article.querySelector('div[lang]');
+            const textEl = article.querySelector('[data-testid="tweetText"]');
             const timeEl = article.querySelector('time');
 
             if (textEl && timeEl) {
@@ -146,10 +152,37 @@ async function scrapeTwitterPublicFeed(company, browser) {
             // Skip malformed tweets
           }
         });
-      }
 
-      return items;
-    });
+        // Fallback selector if primary fails
+        if (items.length === 0) {
+          document.querySelectorAll('[role="article"]').forEach(article => {
+            try {
+              const textEl = article.querySelector('div[lang]');
+              const timeEl = article.querySelector('time');
+
+              if (textEl && timeEl) {
+                const text = textEl.innerText || textEl.textContent || '';
+                const datetime = timeEl.getAttribute('datetime') || '';
+
+                if (text && datetime) {
+                  items.push({
+                    text: text.substring(0, 500),
+                    timestamp: datetime
+                  });
+                }
+              }
+            } catch (e) {
+              // Skip malformed tweets
+            }
+          });
+        }
+
+        return items;
+      });
+    } catch (err) {
+      console.log(`  ⚠️  Failed to extract tweets: ${err.message}`);
+      return { success: false, articles: [] };
+    }
 
     const recentTweets = tweets.filter(t => isRecentArticle(t.timestamp));
 
@@ -172,7 +205,13 @@ async function scrapeTwitterPublicFeed(company, browser) {
     console.log(`  ⚠️  Twitter scrape failed: ${err.message}`);
     return { success: false, articles: [] };
   } finally {
-    if (page) await page.close();
+    if (page) {
+      try {
+        await page.close();
+      } catch (err) {
+        // Ignore close errors
+      }
+    }
   }
 }
 
@@ -223,6 +262,17 @@ async function main() {
 
       console.log(`📱 ${company.name}`);
 
+      // Recover browser if it crashed
+      if (!browser || browser.isConnected?.() === false) {
+        console.log(`  🔄 Browser crashed, restarting...`);
+        if (browser) {
+          try {
+            await browser.close();
+          } catch (e) {}
+        }
+        browser = await chromium.launch({ headless: true });
+      }
+
       const result = await scrapeTwitterPublicFeed(company, browser);
 
       if (result.articles && result.articles.length > 0) {
@@ -256,7 +306,11 @@ async function main() {
     console.log('═'.repeat(70));
 
   } finally {
-    if (browser) await browser.close();
+    if (browser) {
+      try {
+        await browser.close();
+      } catch (e) {}
+    }
   }
 }
 

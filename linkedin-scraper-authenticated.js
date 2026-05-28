@@ -71,45 +71,75 @@ function getRandomDelay(minSeconds = 10, maxSeconds = 60) {
 async function scrapeLinkedInAuthenticated(company, browser, credentials) {
   let page;
   try {
-    page = await browser.newPage();
+    try {
+      page = await browser.newPage();
+    } catch (err) {
+      console.log(`  ⚠️  Browser context lost, skipping...`);
+      return { success: false, articles: [] };
+    }
+
     page.setDefaultTimeout(30000);
-    
+
     console.log(`  🔐 Authenticating LinkedIn...`);
-    
+
     // Step 1: Login
-    await page.goto('https://www.linkedin.com/login', { waitUntil: 'networkidle' });
-    await page.fill('input[name="session_key"]', credentials.email);
-    await page.fill('input[name="session_password"]', credentials.password);
-    await page.click('button[type="submit"]');
-    
-    // Wait for login to complete
-    await page.waitForNavigation({ waitUntil: 'networkidle' });
-    
+    try {
+      await page.goto('https://www.linkedin.com/login', { waitUntil: 'domcontentloaded', timeout: 45000 });
+      await page.fill('input[name="session_key"]', credentials.email);
+      await page.fill('input[name="session_password"]', credentials.password);
+      await page.click('button[type="submit"]');
+
+      // Wait for login to complete
+      try {
+        await page.waitForNavigation({ waitUntil: 'domcontentloaded', timeout: 45000 });
+      } catch (err) {
+        console.log(`  ⚠️  Login timeout, continuing...`);
+      }
+    } catch (err) {
+      console.log(`  ⚠️  Login failed: ${err.message}`);
+      return { success: false, articles: [] };
+    }
+
     // Step 2: Navigate to company page
     console.log(`  📄 Loading ${company.name} company posts...`);
-    await page.goto(company.linkedin_url + '/posts/', { waitUntil: 'networkidle' });
-    
-    // Step 3: Scroll to load posts
-    for (let i = 0; i < 3; i++) {
-      await page.evaluate(() => window.scrollBy(0, window.innerHeight));
-      await page.waitForTimeout(1000);
+    try {
+      await page.goto(company.linkedin_url + '/posts/', { waitUntil: 'domcontentloaded', timeout: 45000 });
+    } catch (err) {
+      console.log(`  ⚠️  Company page timeout, skipping...`);
+      return { success: false, articles: [] };
     }
-    
+
+    // Step 3: Scroll to load posts
+    try {
+      for (let i = 0; i < 3; i++) {
+        await page.evaluate(() => window.scrollBy(0, window.innerHeight));
+        await page.waitForTimeout(1000);
+      }
+    } catch (err) {
+      // Continue even if scrolling fails
+    }
+
     // Step 4: Extract posts
-    const posts = await page.evaluate(() => {
-      const items = [];
-      document.querySelectorAll('[data-feed-item-id]').forEach(el => {
-        const text = el.querySelector('[data-test-id="post__content__text-snippet"]')?.textContent || '';
-        const time = el.querySelector('time')?.getAttribute('datetime') || '';
-        if (text && time) {
-          items.push({ text: text.substring(0, 200), timestamp: time });
-        }
+    let posts = [];
+    try {
+      posts = await page.evaluate(() => {
+        const items = [];
+        document.querySelectorAll('[data-feed-item-id]').forEach(el => {
+          const text = el.querySelector('[data-test-id="post__content__text-snippet"]')?.textContent || '';
+          const time = el.querySelector('time')?.getAttribute('datetime') || '';
+          if (text && time) {
+            items.push({ text: text.substring(0, 200), timestamp: time });
+          }
+        });
+        return items;
       });
-      return items;
-    });
-    
+    } catch (err) {
+      console.log(`  ⚠️  Failed to extract posts: ${err.message}`);
+      return { success: false, articles: [] };
+    }
+
     console.log(`  ✅ Found ${posts.length} posts`);
-    
+
     return {
       success: true,
       articles: posts.map(p => ({
@@ -122,12 +152,18 @@ async function scrapeLinkedInAuthenticated(company, browser, credentials) {
         company: [company.name]
       }))
     };
-    
+
   } catch (err) {
     console.log(`  ⚠️  Authentication failed: ${err.message}`);
     return { success: false, articles: [] };
   } finally {
-    if (page) await page.close();
+    if (page) {
+      try {
+        await page.close();
+      } catch (err) {
+        // Ignore close errors
+      }
+    }
   }
 }
 
@@ -243,6 +279,17 @@ async function main() {
       }
 
       console.log(`📰 ${company.name}`);
+
+      // Recover browser if it crashed
+      if (!browser || browser.isConnected?.() === false) {
+        console.log(`  🔄 Browser crashed, restarting...`);
+        if (browser) {
+          try {
+            await browser.close();
+          } catch (e) {}
+        }
+        browser = await chromium.launch({ headless: true });
+      }
 
       let result;
       if (useAuthenticated) {
